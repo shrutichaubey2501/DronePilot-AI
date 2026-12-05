@@ -1,0 +1,26 @@
+[project]
+name = "drone-chatbot"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+description = "Local catalogue assistant for approved drone-product information"
+dependencies = [
+    "alembic>=1.20.1",
+    "fastapi>=0.165.0",
+    "httpx>=0.29.0",
+    "langchain>=1.5.2",
+    "langchain-openai>=1.8.7",
+    "langgraph>=1.2.24",
+    "openai>=3.60.0",
+    "pgvector>=0.5.1",
+    "psycopg[binary]>=3.3.9",
+    "pydantic-settings>=2.16.3",
+    "pytest>=9.2.0",
+    "sentence-transformers>=6.3.0",
+    "tavily-python>=0.8.5",
+    "truststore>=0.10.5",
+    "uvicorn[standard]>=0.55.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
